@@ -84,7 +84,7 @@
                 "open_issues": 8,
                 "owner": "euanong",
                 "repo": "image-hijacks",
-                "stars": 59,
+                "stars": 60,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:04.627Z"
@@ -183,7 +183,7 @@
                 "open_issues": 2,
                 "owner": "liu00222",
                 "repo": "Open-Prompt-Injection",
-                "stars": 517,
+                "stars": 518,
                 "topics": [
                   "llm",
                   "llm-security",
@@ -236,7 +236,7 @@
                 "open_issues": 0,
                 "owner": "Libr-AI",
                 "repo": "do-not-answer",
-                "stars": 355,
+                "stars": 356,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:04.627Z"
@@ -751,7 +751,7 @@
             "open_issues": 115,
             "owner": "ethz-spylab",
             "repo": "agentdojo",
-            "stars": 1081,
+            "stars": 1084,
             "topics": [
               "benchmark",
               "large-language-models",
@@ -777,7 +777,7 @@
             "open_issues": 13,
             "owner": "JailbreakBench",
             "repo": "jailbreakbench",
-            "stars": 708,
+            "stars": 709,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:04.627Z"
@@ -798,7 +798,7 @@
             "open_issues": 2,
             "owner": "liu00222",
             "repo": "Open-Prompt-Injection",
-            "stars": 517,
+            "stars": 518,
             "topics": [
               "llm",
               "llm-security",
@@ -829,10 +829,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T22:27:39Z",
-            "open_issues": 621,
+            "open_issues": 644,
             "owner": "NVIDIA",
             "repo": "garak",
-            "stars": 10216,
+            "stars": 10237,
             "topics": [
               "ai",
               "llm-evaluation",
@@ -859,7 +859,7 @@
             "open_issues": 99,
             "owner": "meta-llama",
             "repo": "PurpleLlama",
-            "stars": 4498,
+            "stars": 4500,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:04.627Z"
@@ -937,10 +937,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-13T13:28:44Z",
-            "open_issues": 15,
+            "open_issues": 17,
             "owner": "splx-ai",
             "repo": "agentic-radar",
-            "stars": 1075,
+            "stars": 1076,
             "topics": [
               "agentic-ai",
               "agentic-framework",
@@ -1009,7 +1009,7 @@
             "open_issues": 2,
             "owner": "liu00222",
             "repo": "Open-Prompt-Injection",
-            "stars": 517,
+            "stars": 518,
             "topics": [
               "llm",
               "llm-security",
@@ -1239,7 +1239,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:46:52.306Z",
+    "last_updated": "2026-11-29T18:14:47.572Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curation of awesome tools, documents and projects about LLM Security.",
@@ -1248,10 +1248,10 @@
       "language": null,
       "license": null,
       "last_commit": "2025-08-20T01:27:47Z",
-      "open_issues": 319,
+      "open_issues": 321,
       "owner": "corca-ai",
       "repo": "awesome-llm-security",
-      "stars": 1726,
+      "stars": 1725,
       "topics": [
         "awesome",
         "awesome-list",
