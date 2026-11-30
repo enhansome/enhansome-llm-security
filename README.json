@@ -21,7 +21,7 @@
                 "open_issues": 69,
                 "owner": "llm-attacks",
                 "repo": "llm-attacks",
-                "stars": 4874,
+                "stars": 4875,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:04.627Z"
@@ -211,7 +211,7 @@
                 "open_issues": 3,
                 "owner": "LLM-Tuning-Safety",
                 "repo": "LLMs-Finetuning-Safety",
-                "stars": 361,
+                "stars": 363,
                 "topics": [
                   "alignment",
                   "llm",
@@ -476,7 +476,7 @@
                 "open_issues": 6,
                 "owner": "pasquini-dario",
                 "repo": "LLMmap",
-                "stars": 519,
+                "stars": 520,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:04.627Z"
@@ -751,7 +751,7 @@
             "open_issues": 115,
             "owner": "ethz-spylab",
             "repo": "agentdojo",
-            "stars": 1084,
+            "stars": 1088,
             "topics": [
               "benchmark",
               "large-language-models",
@@ -828,11 +828,11 @@
             "id": 639097338,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T22:27:39Z",
-            "open_issues": 644,
+            "last_commit": "2026-11-30T21:24:21Z",
+            "open_issues": 650,
             "owner": "NVIDIA",
             "repo": "garak",
-            "stars": 10237,
+            "stars": 10260,
             "topics": [
               "ai",
               "llm-evaluation",
@@ -859,7 +859,7 @@
             "open_issues": 99,
             "owner": "meta-llama",
             "repo": "PurpleLlama",
-            "stars": 4500,
+            "stars": 4499,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:04.627Z"
@@ -880,7 +880,7 @@
             "open_issues": 37,
             "owner": "protectai",
             "repo": "llm-guard",
-            "stars": 3223,
+            "stars": 3225,
             "topics": [
               "adversarial-machine-learning",
               "chatgpt",
@@ -912,7 +912,7 @@
             "open_issues": 32,
             "owner": "protectai",
             "repo": "rebuff",
-            "stars": 1533,
+            "stars": 1534,
             "topics": [
               "llm",
               "llmops",
@@ -940,7 +940,7 @@
             "open_issues": 17,
             "owner": "splx-ai",
             "repo": "agentic-radar",
-            "stars": 1076,
+            "stars": 1077,
             "topics": [
               "agentic-ai",
               "agentic-framework",
@@ -978,7 +978,7 @@
             "open_issues": 19,
             "owner": "prompt-security",
             "repo": "ps-fuzz",
-            "stars": 721,
+            "stars": 722,
             "topics": [
               "ai",
               "ai-fuzzer",
@@ -1239,7 +1239,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:14:47.572Z",
+    "last_updated": "2026-11-30T22:52:10.629Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curation of awesome tools, documents and projects about LLM Security.",
@@ -1248,7 +1248,7 @@
       "language": null,
       "license": null,
       "last_commit": "2025-08-20T01:27:47Z",
-      "open_issues": 321,
+      "open_issues": 324,
       "owner": "corca-ai",
       "repo": "awesome-llm-security",
       "stars": 1725,
